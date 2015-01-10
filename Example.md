@@ -15,6 +15,8 @@ List kmeans(const arma::mat& data, const int& clusters) {
     arma::Col<size_t> assignments;
 
     // Initialize with the default arguments.
+    // More specification available
+    // Like KMeans<mlpack::metric::MahalanobisDistance> k(1000, 1.0, distance);
     KMeans<> k;
 
     k.Cluster(data, clusters, assignments); 
