@@ -1,6 +1,6 @@
 k means example
 ================
-By using RcppMLPACK, a k-means method which can be called by R can be implemented like below. The interfere between R and C++ is handled by Rcpp and RcppArmadillo.
+By using RcppMLPACK, a k-means method which can be called by R can be implemented like below. The interface between R and C++ is handled by Rcpp and RcppArmadillo.
 
 
 ```cpp
