@@ -4,7 +4,6 @@ use MLPACK code in their own package. It follows the structure of RcppArmadillo.
 
 ```r
 library(RcppMLPACK)
-library(RcppMLPACK)
 RcppMLPACK.package.skeleton("foobar")
 Creating directories ...
 Creating DESCRIPTION ...
